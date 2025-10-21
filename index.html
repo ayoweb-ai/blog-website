@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Static Blog CMS (with Search & Tags)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📰 Caleb’s Static Blog CMS</h1>
+    <p>Create, Search, and Filter Blog Posts Locally</p>
+  </header>
+
+  <main>
+    <!-- Create Post Form -->
+    <section class="form-section">
+      <h2>Create New Post</h2>
+      <form id="postForm">
+        <input type="text" id="title" placeholder="Enter Post Title" required />
+        <textarea id="content" rows="5" placeholder="Write your post..." required></textarea>
+        <select id="category" required>
+          <option value="" disabled selected>Choose Category</option>
+          <option value="Frontend">Frontend</option>
+          <option value="Backend">Backend</option>
+          <option value="Web Design">Web Design</option>
+          <option value="Personal">Personal</option>
+        </select>
+        <button type="submit">Publish Post</button>
+      </form>
+    </section>
+
+    <!-- Search & Filter -->
+    <section class="filter-section">
+      <h2>🔍 Search & Filter</h2>
+      <input type="text" id="searchInput" placeholder="Search by title or content..." />
+      <select id="filterCategory">
+        <option value="All">All Categories</option>
+        <option value="Frontend">Frontend</option>
+        <option value="Backend">Backend</option>
+        <option value="Web Design">Web Design</option>
+        <option value="Personal">Personal</option>
+      </select>
+    </section>
+
+    <!-- Posts -->
+    <section class="posts-section">
+      <h2>📚 All Blog Posts</h2>
+      <div id="postsContainer"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Caleb Babalola | Built with HTML, CSS & JS ⚡</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
